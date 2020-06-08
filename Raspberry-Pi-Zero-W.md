@@ -3,14 +3,13 @@
 
 ## Setup
 ### Create a bootable SD card
-#### Download IMG
-Download the Raspbian Stretch Lite image ZIP
+#### Download the Raspbian Stretch Lite image ZIP
+- Download the latest version of [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) and install it
+
+#### Download and Flash IMG
+Use the Raspberry Pi Imager to download and create a bootable SD card
 - Download https://downloads.raspberrypi.org/raspbian_lite_latest
 - (Or https://www.raspberrypi.org/downloads/raspbian/ > Stretch Lite)
-
-#### Flash IMG
-Use the Etcher tool to create a bootable SD card
-- Install https://etcher.io/ (MacOS, Windows, Linux)
 - Flash the (zipped) Raspbian Lite IMG to the SD card
 - Remove and re-insert the SD card to your computer
 - There should now be a disk drive named _boot_
