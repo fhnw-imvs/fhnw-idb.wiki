@@ -3,6 +3,8 @@
 ## Code
 ### CircuitPython
 #### Setup
+* https://learn.adafruit.com/welcome-to-circuitpython/installing-mu-editor
+* https://learn.adafruit.com/welcome-to-circuitpython/installing-circuitpython
 * https://circuitpython.org/board/feather_nrf52840_express/
 
 #### Language & API
