@@ -4,25 +4,14 @@
 ## Code
 ### Arduino
 #### Setup (step-by-step)
-* https://learn.adafruit.com/adafruit-feather-huzzah-esp8266/using-arduino-ide
+* https://learn.adafruit.com/building-and-running-micropython-on-the-esp8266
 
-#### Setup (for experts)
-* USB Driver for macOS, Windows: http://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers
-* On macOS, after install, go to System Preferences > Security & Privacy > General > Allow ...
-* On macOS 10.12.6 Sierra or higher, if above does not work, try this USB driver legacy version: http://community.silabs.com/t5/Interface-Knowledge-Base/Legacy-OS-Software-and-Driver-Packages/ta-p/182585
-* Preferences > Additional Boards Manager URL: ```http://arduino.esp8266.com/stable/package_esp8266com_index.json```
-* Tools > Board > Boards Manager... > esp8266 by ESP8266 Community > (v2.4.2) > Install
-* Tools > Board > Adafruit Feather HUZZAH ESP8266
-* Tools > Board > Flash Size > 4M (3M SPIFFS)
-* Tools > Board > CPU frequency > 80 MHz
-* Tools > Board > Upload Speed > 115200
-* Tools > Port > ...
-
-#### Language
-* https://www.arduino.cc/reference/en/
+#### Language & API
+* https://www.python.org/doc/
+* http://docs.micropython.org/en/latest/
 
 #### Troubleshooting
-* If _Tools > Port_ is disabled, consider replacing the USB cable
+* TODO
 
 ## Pinout
 > Note: the Particle [Grove adapter](https://github.com/tamberg/fhnw-iot/wiki/Grove-Adapters#grove-shield-for-feather) needs [this fix](https://github.com/tamberg/fhnw-iot/issues/1#issuecomment-512249694) and [this fix](https://github.com/tamberg/fhnw-iot/issues/10#issuecomment-536189495) to work with the ESP8266.
