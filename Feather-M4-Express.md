@@ -1,18 +1,15 @@
 ## Buy
 * https://www.adafruit.com/product/3857 (~23$)
 ## Code
-### Arduino
-#### Setup (step-by-step)
-* https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/setup
-#### Setup (for experts)
-* https://github.com/adafruit/Adafruit_Windows_Drivers/releases/latest
-* Preferences > Additional Boards Manager URL: ```https://adafruit.github.io/arduino-board-index/package_adafruit_index.json```
-* Tools > Board > Boards Manager... > Adafruit SAMD Boards
-* Tools > Board > Adafruit M4 Feather Express
-* Tools > Port > ...
+### CircuitPython
+#### Setup
+* https://learn.adafruit.com/welcome-to-circuitpython/installing-mu-editor
+* https://learn.adafruit.com/welcome-to-circuitpython/installing-circuitpython
+* https://circuitpython.org/board/feather_m4_express/
 
-#### Language
-* https://www.arduino.cc/reference/en/
+#### Language & API
+* https://www.python.org/doc/
+* https://circuitpython.org/
 
 ## Pinout
 * https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/pinouts
