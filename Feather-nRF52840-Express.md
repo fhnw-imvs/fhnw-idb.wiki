@@ -38,6 +38,14 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 #### Language
 * https://www.arduino.cc/reference/en/
 
+### CircuitPython
+#### Setup
+* https://circuitpython.org/board/feather_nrf52840_express/
+
+#### Language & API
+* https://www.python.org/doc/
+* http://docs.micropython.org/en/latest/
+
 ## Pinout
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
 * <s>https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/device-pinout</s> (see [#15](https://github.com/tamberg/fhnw-iot/issues/15))
