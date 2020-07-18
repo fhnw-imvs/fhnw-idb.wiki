@@ -10,9 +10,6 @@
 * https://www.python.org/doc/
 * http://docs.micropython.org/en/latest/
 
-#### Troubleshooting
-* TODO
-
 ## Pinout
 > Note: the Particle [Grove adapter](https://github.com/tamberg/fhnw-iot/wiki/Grove-Adapters#grove-shield-for-feather) needs [this fix](https://github.com/tamberg/fhnw-iot/issues/1#issuecomment-512249694) and [this fix](https://github.com/tamberg/fhnw-iot/issues/10#issuecomment-536189495) to work with the ESP8266.
 
