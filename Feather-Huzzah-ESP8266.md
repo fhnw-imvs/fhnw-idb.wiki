@@ -2,7 +2,7 @@
 * https://www.adafruit.com/product/3213 (w/ stacking headers, ~20$)
 
 ## Code
-### Arduino
+### MicroPython
 #### Setup (step-by-step)
 * https://learn.adafruit.com/building-and-running-micropython-on-the-esp8266
 
