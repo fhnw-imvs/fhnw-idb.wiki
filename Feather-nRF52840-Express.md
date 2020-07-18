@@ -44,7 +44,7 @@ $ adafruit-nrfutil.exe --verbose dfu serial --package feather_nrf52840_express_b
 
 #### Language & API
 * https://www.python.org/doc/
-* http://docs.micropython.org/en/latest/
+* https://circuitpython.org/
 
 ## Pinout
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
