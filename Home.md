@@ -1,5 +1,5 @@
 # IoT Data Collection Wiki
-The Wiki contains tools and hardware setup instructions which are referenced by lessons.
+The Wiki contains tools and hardware setup instructions which are referenced by this course.
 
 Found a typo or something missing? [Submit an issue](./../issues).
 ## Development tools
