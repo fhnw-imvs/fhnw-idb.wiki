@@ -1,15 +1,3 @@
-# coap
-## Install CoAP-CLI
-* https://github.com/mcollina/coap-cli/<pre>
-$ sudo npm install coap-cli -g</pre>
-## Usage
-* Get<pre>
-$ coap get coap://coap.me/.well-known/core</pre>
-* Post<pre>
-$ coap post -p '...' coap://...</pre>
-* Put<pre>
-$ coap put -p '...' coap://...</pre>
-
 # curl
 ## Install cURL
 * https://curl.haxx.se > Download
