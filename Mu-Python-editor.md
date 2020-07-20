@@ -6,3 +6,6 @@ https://codewith.mu/en/download
 
 ## Developing for Raspberry Pi
 ...
+
+## Plotting Serial Data with Mu
+https://codewith.mu/en/tutorials/1.0/plotter
