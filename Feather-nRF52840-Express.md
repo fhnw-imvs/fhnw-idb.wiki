@@ -10,6 +10,7 @@
 #### Language & API
 * https://www.python.org/doc/
 * https://circuitpython.org/
+* http://circuitpython.readthedocs.io/en/latest/
 
 ## Pinout
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
