@@ -1,5 +1,5 @@
 ## Installing the Mu Python editor
-https://codewith.mu/
+https://codewith.mu/en/download
 
 ## Developing for ESP8266
 ...
