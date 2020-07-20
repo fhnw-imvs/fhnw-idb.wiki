@@ -10,6 +10,7 @@
 #### Language & API
 * https://www.python.org/doc/
 * https://circuitpython.org/
+* http://circuitpython.readthedocs.io/en/latest/
 
 ## Pinout
 * https://learn.adafruit.com/adafruit-feather-m4-express-atsamd51/pinouts
