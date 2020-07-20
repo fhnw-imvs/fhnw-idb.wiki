@@ -1,5 +1,5 @@
 ## Installing the Mu IDE
-https://code.visualstudio.com/
+https://codewith.mu/
 
 ## Developing for ESP8266
 ...
