@@ -10,7 +10,6 @@ Found a typo or something missing? [Submit an issue](./../issues).
 ### Command-line tools
 * [curl](./Command-Line-Tools#curl)
 * [mqtt](./Command-Line-Tools#mqtt)
-* [coap](./Command-Line-Tools#coap)
 
 ### Network analysis
 * [Wireshark](https://wireshark.org)
