@@ -11,9 +11,6 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [curl](./Command-Line-Tools#curl)
 * [mqtt](./Command-Line-Tools#mqtt)
 
-### Network analysis
-* [Wireshark](https://wireshark.org)
-
 ## Hardware
 <img src="https://live.staticflickr.com/65535/47993555067_c2609c5749_b.jpg"/>
 
