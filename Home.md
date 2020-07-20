@@ -4,6 +4,7 @@ The Wiki contains tools and hardware setup instructions which are referenced by 
 Found a typo or something missing? [Submit an issue](./../issues).
 ## Development tools
 ### Development environment
+* [Mu](./Mu)
 * [VS Code](./VS-Code)
 
 ### Command-line tools
