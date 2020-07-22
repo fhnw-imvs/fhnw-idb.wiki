@@ -57,3 +57,8 @@ Found a typo or something missing? [Submit an issue](./../issues).
 ### Javascript
 * http://eloquentjavascript.net/index.html
 * https://github.com/advanced-js/syllabus#resources
+
+### Python
+* https://www.learnpython.dev/
+* https://learnpythonthehardway.org/
+* https://docs.python.org/3/tutorial/index.html
