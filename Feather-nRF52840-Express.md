@@ -1,5 +1,6 @@
 ## Buy
 * https://www.adafruit.com/product/4062 (~25$)
+* https://www.adafruit.com/product/4516 (~29$, with sensors)
 ## Code
 ### CircuitPython
 #### Setup
