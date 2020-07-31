@@ -3,7 +3,7 @@
 
 ## Setup
 ### Create a bootable SD card
-#### Download the Raspberry Pi Imager tool
+#### Download Raspberry Pi Imager
 - Download the [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) tool and install it
 
 #### Download and Flash IMG
