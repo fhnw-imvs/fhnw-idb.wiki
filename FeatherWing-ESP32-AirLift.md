@@ -4,7 +4,7 @@
 ### CircuitPython
 * https://learn.adafruit.com/adafruit-airlift-featherwing-esp32-wifi-co-processor-featherwing/circuitpython
 * https://github.com/adafruit/Adafruit_CircuitPython_ESP32SPI/blob/master/examples/esp32spi_simpletest.py
-* Requires https://github.com/adafruit/Adafruit_CircuitPython_ESP32SPI (part of [Circuit Python Libraries](https://circuitpython.org/libraries))
+* Requires https://github.com/adafruit/Adafruit_CircuitPython_ESP32SPI (comes with [Circuit Python Libraries](https://circuitpython.org/libraries))
 * https://circuitpython.readthedocs.io/projects/esp32spi/en/latest/api.html
 ## Pinout
 * https://learn.adafruit.com/adafruit-airlift-featherwing-esp32-wifi-co-processor-featherwing/pinouts
