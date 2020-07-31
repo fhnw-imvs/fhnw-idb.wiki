@@ -24,8 +24,8 @@ D2 |**5**
 D3 |**6**
 D4 |**9**
 D5 |**10**
-D6<sup>**</sup>|**21**
-D7<sup>**</sup>|**22**
+D6<sup>*</sup>|**21**
+D7<sup>*</sup>|**22**
 I2C_1 SCL|**21** (SCL)
 I2C_1 SDA|**22** (SDA)
 I2C_2 SCL|**21** (SCL)
@@ -33,9 +33,7 @@ I2C_2 SDA|**22** (SDA)
 UART TX|**1** (TX)
 UART RX|**0** (RX)
 
-<sup>*</sup>) NC = Not Connected
-
-<sup>**</sup>) Only if I2C not used
+<sup>*</sup>) Only if I2C not used
 
 ## Resources
 * https://docs.particle.io/datasheets/accessories/mesh-accessories/#grove-shield
