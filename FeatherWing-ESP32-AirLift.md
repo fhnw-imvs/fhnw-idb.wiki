@@ -1,7 +1,7 @@
 ## Buy
 * https://www.adafruit.com/product/4264 (~13$)
 ## Code
-### Python
+### CircuitPython
 * https://learn.adafruit.com/adafruit-airlift-featherwing-esp32-wifi-co-processor-featherwing/circuitpython
 * https://github.com/adafruit/Adafruit_CircuitPython_ESP32SPI/blob/master/examples/esp32spi_simpletest.py
 * https://github.com/adafruit/Adafruit_CircuitPython_ESP32SPI
