@@ -18,10 +18,10 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W) with Wi-Fi & BLE
 
 ### Microcontrollers
-* [Feather Huzzah ESP8266](./Feather-Huzzah-ESP8266) with Wi-Fi
 * [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE
 
 ### Extensions
+* [FeatherWing ESP32](./FeatherWing-ESP32) Wi-Fi
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
 
 ### Grove sensors
