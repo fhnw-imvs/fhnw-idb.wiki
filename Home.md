@@ -21,7 +21,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE
 
 ### Extensions
-* [FeatherWing ESP32](./FeatherWing-ESP32) Wi-Fi
+* [FeatherWing ESP32 AirLift](./FeatherWing-ESP32-AirLift) Wi-Fi
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
 
 ### Grove sensors
