@@ -43,7 +43,7 @@ Yellow|SIG (Digital)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/blink/blink.py
+* https://github.com/tamberg/fhnw-idb/blob/master/introduction/CircuitPython/blink/blink.py
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -92,7 +92,7 @@ Yellow|SIG (Digital)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/blink/blink.py
+* https://github.com/tamberg/fhnw-idb/blob/master/introduction/CircuitPython/blink/blink.py
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
