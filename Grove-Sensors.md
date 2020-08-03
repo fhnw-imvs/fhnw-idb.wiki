@@ -14,14 +14,8 @@ White|NC
 Yellow|SIG (Digital)
 
 ## Code
-### Arduino
-* https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/ (built-in)
-* Example: File > Examples > Basics > DigitalReadSerial
-* Example: File > Examples > Digital > Button
-### Java on Raspberry Pi
-* TODO
-### Node.js on Raspberry Pi
-* TODO
+### CircuitPython
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/button/button.py
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 
