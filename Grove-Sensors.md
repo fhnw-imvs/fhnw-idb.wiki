@@ -39,9 +39,8 @@ White|NC
 Yellow|SIG (Analog)
 
 ## Code
-### Arduino
-* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
-* Example: File > Examples > AnalogReadSerial
+### CircuitPython
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/analog/analog.py
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -63,9 +62,8 @@ White|NC
 Yellow|SIG (Analog)
 
 ## Code
-### Arduino
-* https://www.arduino.cc/reference/en/language/functions/analog-io/analogread/ (built-in)
-* Example: File > Examples > AnalogReadSerial
+### CircuitPython
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/analog/analog.py
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -87,21 +85,8 @@ White|NC
 Yellow|SIG (Digital)
 
 ## Code
-### Arduino
-#### ESP8266
-* Library: Sketch > Include Library > Manage Libraries... > **DHTesp** > Install 
-* Example: File > Examples > DHT sensor library for ESPx > DHT_ESP8266
-    * In the example code, make sure to use DHT11<pre>
-//dht.setup(..., DHTesp::DHT22);
-dht.setup(..., DHTesp::DHT11);</pre>
-
-#### nRF52840
-* Library: Sketch > Include Library > Manage Libraries... > **Grove DHT11** > Install 
-* Example: File > Examples > Grove Temperature and Humidity Sensor > DHTtester
-    * In the example code, make sure to use DHT11<pre>
-//#define DHTTYPE DHT22
-#define DHTTYPE DHT11</pre>
-
+### CircuitPython
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/dht/dht.py
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -124,9 +109,8 @@ White|NC
 Yellow|SIG (Digital, PWM)
 
 ## Code
-### Arduino
-* Library: Sketch > Include Library > Manage Libraries... > Grove Ultrasonic Ranger > Install
-* Example: File > Examples > Grove Ultrasonic Ranger > UltrasonicDisplayOnTerm
+### CircuitPython
+* TODO
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
