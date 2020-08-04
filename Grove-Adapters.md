@@ -20,18 +20,18 @@ A2 |A2
 A3 |A3
 A4 |A4
 A5 |A5
-D2 |**5**
-D3 |**6**
-D4 |**9**
-D5 |**10**
-D6<sup>*</sup>|**21**
-D7<sup>*</sup>|**22**
-I2C_1 SCL|**21** (SCL)
-I2C_1 SDA|**22** (SDA)
-I2C_2 SCL|**21** (SCL)
-I2C_2 SDA|**22** (SDA)
-UART TX|**1** (TX)
-UART RX|**0** (RX)
+D2 |**D5**
+D3 |**D6**
+D4 |**D9**
+D5 |**D10**
+D6<sup>*</sup>|**D21**
+D7<sup>*</sup>|**D22**
+I2C_1 SCL|**D21** (SCL)
+I2C_1 SDA|**D22** (SDA)
+I2C_2 SCL|**D21** (SCL)
+I2C_2 SDA|**D22** (SDA)
+UART TX|**D1** (TX)
+UART RX|**D0** (RX)
 
 <sup>*</sup>) Only if I2C not used
 
