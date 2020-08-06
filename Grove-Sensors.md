@@ -15,7 +15,7 @@ Yellow|SIG (Digital)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/digital_input/digital_input.py
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/digital_input
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 
