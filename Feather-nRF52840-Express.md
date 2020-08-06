@@ -17,6 +17,7 @@
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather/pinouts
 * <s>https://learn.adafruit.com/bluefruit-nrf52-feather-learning-guide/device-pinout</s> (see [#15](https://github.com/tamberg/fhnw-iot/issues/15))
 <img title="CC BY-SA adafruit.com" src="https://cdn-learn.adafruit.com/assets/assets/000/068/578/large1024/circuitpython_Screenshot_2019-01-02_at_12.04.27.png?1546446487" width="540"/>
+![Feather nRF52840 Express Pinout](https://live.staticflickr.com/65535/50195343001_5498ff1b4f_b.jpg)
 
 ## Resources
 * https://learn.adafruit.com/introducing-the-adafruit-nrf52840-feather ([.pdf](https://cdn-learn.adafruit.com/downloads/pdf/introducing-the-adafruit-nrf52840-feather.pdf))
