@@ -16,7 +16,7 @@ Yellow|CLK (Digital)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/tm1637/tm1637.py
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/tm1637
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -43,7 +43,7 @@ Yellow|SIG (Digital)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/introduction/CircuitPython/blink/blink.py
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/digital_output
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -67,7 +67,7 @@ Yellow|CIN (Clock In, Digital)|COUT (Clock Out, Digital)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/grove_rgbled/grove_rgbled.py
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/grove_rgbled
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -92,7 +92,8 @@ Yellow|SIG (Digital)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/introduction/CircuitPython/blink/blink.py
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/digital_output
+
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
