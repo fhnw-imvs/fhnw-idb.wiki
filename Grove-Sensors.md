@@ -40,7 +40,7 @@ Yellow|SIG (Analog)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/analog/analog.py
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/analog_input
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -63,7 +63,7 @@ Yellow|SIG (Analog)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/analog/analog.py
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/analog_input
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -86,7 +86,7 @@ Yellow|SIG (Digital)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/dht/dht.py
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/dht
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
@@ -110,7 +110,7 @@ Yellow|SIG (Digital, PWM)
 
 ## Code
 ### CircuitPython
-* TODO
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/grove_ranger
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
