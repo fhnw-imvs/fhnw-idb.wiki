@@ -4,9 +4,8 @@
 ## Code
 ### CircuitPython
 #### Setup
-Plug in the nRF52840 via USB - if a CIRCUITPY drive shows up, you're done.
 * https://learn.adafruit.com/welcome-to-circuitpython/installing-mu-editor
-* https://learn.adafruit.com/welcome-to-circuitpython/installing-circuitpython
+* Plug in the nRF52840 via USB - if a CIRCUITPY drive shows up, you're done, else https://learn.adafruit.com/welcome-to-circuitpython/installing-circuitpython
 * https://circuitpython.org/board/feather_nrf52840_express/
 
 #### Language & API
