@@ -1,5 +1,9 @@
+## Buy
+* TODO
+
 ## Pinout
 * https://www.u-blox.com/sites/default/files/PAM-7Q_DataSheet_%28UBX-13002455%29.pdf p.11
+* https://github.com/tamberg/fhnw-idb/wiki/Grove-Adapters#grove-jumper-wires
 
 Connect to Grove UART
 
