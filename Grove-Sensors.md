@@ -118,7 +118,7 @@ Yellow|SIG (Digital)
 * https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
 
 # Tilt Switch
-<img title="(c) seeedstudio.com" width="150" src="https://live.staticflickr.com/65535/50987607638_86593a7e32_q.jpg"/>
+<img title="(c) seeedstudio.com" width="150" src="https://live.staticflickr.com/65535/50987607638_86593a7e32_m.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Tilt-Switch.html (~3$)
