@@ -15,7 +15,7 @@ Yellow|SIG (Digital)
 
 ## Code
 ### CircuitPython
-* https://circuitpython.readthedocs.io/projects/scd30/en/latest/index.html
+* Library: https://circuitpython.readthedocs.io/projects/scd30/en/latest/index.html
 ### Python on Raspberry Pi
 * Library: https://duckduckgo.com/?q=python+library+scd30
 
