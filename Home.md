@@ -24,7 +24,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [FeatherWing ESP32 AirLift](./FeatherWing-ESP32-AirLift) Wi-Fi
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN<sup>*</sup>
 
-<sup>*</sup>Supply Chain Challenge only
+<i><sup>*</sup>Supply Chain Challenge only</i>
 
 ### Grove sensors
 * [Button](./Grove-Sensors#button)
@@ -36,7 +36,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Tilt Sensor](./Grove-Sensors#tilt-sensor)<sup>*</sup>
 * [Ultrasonic Ranger](./Grove-Sensors#ultrasonic-ranger)
 
-<sup>*</sup>Smart Classroom Challenge only
+<i><sup>*</sup>Smart Classroom Challenge only</i>
 
 ### Grove actuators
 * [4-Digit Display](./Grove-Actuators#4-digit-display-tm1637)
