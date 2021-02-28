@@ -26,10 +26,12 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ### Grove sensors
 * [Button](./Grove-Sensors#button)
-* [CO2 Sensor](./Grove-Sensors#co2-sensor-scd30)
+* [CO2 Sensor](./Grove-Sensors#co2-sensor-scd30)<sup>**</sup>
 * [Light Sensor v1.2](./Grove-Sensors#light-sensor-v12)
+* [PIR Sensor](./Grove-Sensors#pir-sensor)<sup>**</sup>
 * [Rotary Angle Sensor](./Grove-Sensors#rotary-angle-sensor)
 * [Temperature & Humidity Sensor](./Grove-Sensors#temperature--humidity-sensor)
+* [Tilt Sensor](./Grove-Sensors#tilt-sensor)<sup>**</sup>
 * [Ultrasonic Ranger](./Grove-Sensors#ultrasonic-ranger)
 
 ### Grove actuators
