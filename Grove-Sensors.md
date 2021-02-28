@@ -15,9 +15,9 @@ Yellow|SIG (Digital)
 
 ## Code
 ### CircuitPython
-* Library: https://circuitpython.readthedocs.io/projects/scd30/en/latest/index.html
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/digital_input
 ### Python on Raspberry Pi
-* Library: https://duckduckgo.com/?q=python+library+scd30
+* Library: https://github.com/Seeed-Studio/grove.py
 
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Button/
