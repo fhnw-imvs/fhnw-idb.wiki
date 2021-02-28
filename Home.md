@@ -22,10 +22,11 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ### Extensions
 * [FeatherWing ESP32 AirLift](./FeatherWing-ESP32-AirLift) Wi-Fi
-* [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN
+* [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN<sup>*</sup>
 
 ### Grove sensors
 * [Button](./Grove-Sensors#button)
+* [CO2 Sensor](./Grove-Sensors#co2-sensor-scd30)
 * [Light Sensor v1.2](./Grove-Sensors#light-sensor-v12)
 * [Rotary Angle Sensor](./Grove-Sensors#rotary-angle-sensor)
 * [Temperature & Humidity Sensor](./Grove-Sensors#temperature--humidity-sensor)
