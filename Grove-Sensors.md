@@ -117,6 +117,30 @@ Yellow|SIG (Digital)
 * http://wiki.seeedstudio.com/Grove-TemperatureAndHumidity_Sensor/
 * https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
 
+# Tilt Switch
+<img title="(c) seeedstudio.com" width="150" src="https://live.staticflickr.com/65535/50987607638_86593a7e32_q.jpg"/>
+
+## Buy
+* https://www.seeedstudio.com/Grove-Tilt-Switch.html (~3$)
+## Pinout
+Connect to Grove D&lt;XY&gt;
+
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital)
+
+## Code
+### CircuitPython
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/digital_input
+### Python on Raspberry Pi
+* Library: https://github.com/Seeed-Studio/grove.py
+
+## Resources
+* https://wiki.seeedstudio.com/Grove-Tilt_Switch/
+
 # Ultrasonic Ranger
 <img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7920/47069566171_55329078d0.jpg"/>
 
