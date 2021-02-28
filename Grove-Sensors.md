@@ -39,9 +39,9 @@ Yellow|SCL (I2C)
 
 ## Code
 ### CircuitPython
-* TODO
+* https://circuitpython.readthedocs.io/projects/scd30/en/latest/index.html
 ### Python on Raspberry Pi
-* Library: TODO
+* Library: https://duckduckgo.com/?q=python+library+scd30
 
 ## Resources
 * https://wiki.seeedstudio.com/Grove-CO2_Temperature_Humidity_Sensor-SCD30/
