@@ -28,7 +28,7 @@ Yellow|SIG (Digital)
 ## Buy
 * https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD30-p-2911.html (~60$)
 ## Pinout
-Connect to Grove D&lt;XY&gt;
+Connect to Grove D&lt;I2C_X&gt;
 
 Color|Signal
 :---|:---
