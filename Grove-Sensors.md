@@ -22,6 +22,30 @@ Yellow|SIG (Digital)
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Button/
 
+# CO2 Sensor (SCD30)
+<img title="(c) seeedstudio.com" width="150" src="https://live.staticflickr.com/65535/50988275501_d239151382_m.jpg"/>
+
+## Buy
+* https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD30-p-2911.html (~60$)
+## Pinout
+Connect to Grove D&lt;XY&gt;
+
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|SDA (I2C)
+Yellow|SCL (I2C)
+
+## Code
+### CircuitPython
+* TODO
+### Python on Raspberry Pi
+* Library: TODO
+
+## Resources
+* https://wiki.seeedstudio.com/Grove-CO2_Temperature_Humidity_Sensor-SCD30/
+
 # Light Sensor v1.2
 <img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7904/47017455272_85d562ebc7_m.jpg"/>
 
