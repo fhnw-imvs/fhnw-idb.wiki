@@ -23,7 +23,7 @@ Yellow|SIG (Digital)
 * http://wiki.seeedstudio.com/Grove-Button/
 
 # CO2 Sensor (SCD30)
-<img title="(c) seeedstudio.com" width="150" src="https://live.staticflickr.com/65535/50988275501_d239151382_w.jpg"/>
+<img title="(c) seeedstudio.com" width="300" src="https://live.staticflickr.com/65535/50988275501_d239151382_w.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-CO2-Temperature-Humidity-Sensor-SCD30-p-2911.html (~60$)
