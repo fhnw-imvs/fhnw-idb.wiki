@@ -70,6 +70,30 @@ Yellow|SIG (Analog)
 ## Resources
 * http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
+# PIR Motion Sensor
+<img title="(c) seeedstudio.com" width="150" src=""/>
+
+## Buy
+* https://www.seeedstudio.com/Grove-Adjustable-PIR-Motion-Sensor.html (~8$)
+## Pinout
+Connect to Grove D&lt;XY&gt;
+
+Color|Signal
+:---|:---
+Black|GND
+Red|VCC (3.3V)
+White|NC
+Yellow|SIG (Digital)
+
+## Code
+### CircuitPython
+* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/digital_input
+### Python on Raspberry Pi
+* Library: https://github.com/Seeed-Studio/grove.py
+
+## Resources
+* https://wiki.seeedstudio.com/Grove-Adjustable_PIR_Motion_Sensor/
+
 # Rotary Angle Sensor
 <img title="(c) seeedstudio.com" width="150" src="https://c2.staticflickr.com/8/7914/47069477541_e490cb831e_m.jpg"/>
 
