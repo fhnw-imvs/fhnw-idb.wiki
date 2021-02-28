@@ -12,7 +12,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [mqtt](./Command-Line-Tools#mqtt)
 
 ## Hardware
-<img src="https://live.staticflickr.com/65535/47993555067_c2609c5749_b.jpg"/>
+<img src="https://live.staticflickr.com/65535/50988374986_0db047321e_b.jpg"/>
 
 ### Linux computers
 * [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W) with Wi-Fi & BLE
