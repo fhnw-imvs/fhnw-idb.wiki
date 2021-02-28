@@ -71,7 +71,7 @@ Yellow|SIG (Analog)
 * http://wiki.seeedstudio.com/Grove-Light_Sensor/
 
 # PIR Motion Sensor
-<img title="(c) seeedstudio.com" width="150" src=""/>
+<img title="(c) seeedstudio.com" width="300" src="https://live.staticflickr.com/65535/50988444562_30b40cb5de_n.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Adjustable-PIR-Motion-Sensor.html (~8$)
