@@ -126,14 +126,14 @@ Then set the Wi-Fi credentials
     update_config=1
 
     network={
-        ssid="WIFI_SSID"
-        psk="WIFI_PASS"
+        ssid="MY_SSID"
+        psk="MY_PASSWORD"
         key_mgmt=WPA-PSK
     }
 
 Consider using the hashed version of psk, see output of
 
-    $ sudo wpa_passphrase 'WIFI_SSID' 'WIFI_PASS'
+    $ sudo wpa_passphrase 'MY_SSID' 'MY_PASSWORD'
 
 To activate the new config, type
 
