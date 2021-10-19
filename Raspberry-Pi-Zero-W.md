@@ -123,11 +123,11 @@ Use a relay service like [Ngrok](https://ngrok.com/), [Pagekite](https://pagekit
 ### Configure Wi-Fi
 https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 
-Open the Wi-Fi config
+Open the Wi-Fi config file _wpa_supplicant.conf_ (or create it on the SD card)
 
     $ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 
-Then set the Wi-Fi credentials
+The file should contain the following content (using your credentials)
 
     country=UK
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
