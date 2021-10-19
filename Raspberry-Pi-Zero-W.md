@@ -42,7 +42,7 @@ Edit configuration files on the SD card
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
 
-#### Configure Wi-Fi
+#### Configure Wi-Fi (optional)
 - On the disk drive named _boot_, create a file named _wpa_supplicant.conf_<pre>
     $ cd /Volumes/boot
     $ nano wpa_supplicant.conf
