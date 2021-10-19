@@ -32,21 +32,20 @@ Edit configuration files on the SD card
 - The following edits convert the Raspberry into a RNDIS USB device
 - Open _config.txt_ and append _dtoverlay=dwc2_<pre>
     $ cd /Volumes/boot
-    $ open config.txt
+    $ nano config.txt
     $ cat config.txt
     …
     dtoverlay=dwc2</pre>
 - Open _cmdline.txt_ and add _modules-load=dwc2,g_ether_ after _rootwait_<pre>
     $ cd /Volumes/boot
-    $ open cmdline.txt
+    $ nano cmdline.txt
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
 
 #### Configure Wi-Fi
 - On the disk drive named _boot_, create a file named _wpa_supplicant.conf_<pre>
     $ cd /Volumes/boot
-    $ touch wpa_supplicant.conf
-    $ open wpa_supplicant.conf
+    $ nano wpa_supplicant.conf
 - For file content and options, see [Configure Wi-Fi](#configure-wi-fi-1)
 
 #### Connect the USB
