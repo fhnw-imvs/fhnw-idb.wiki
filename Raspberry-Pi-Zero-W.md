@@ -31,6 +31,7 @@ Create an _ssh_ marker file on the SD card
 Edit configuration files on the SD card
 - The following edits convert the Raspberry into a RNDIS USB device
 - Open _config.txt_ and append _dtoverlay=dwc2_<pre>
+    $ cd /Volumes/boot
     $ open config.txt
     $ cat config.txt
     …
@@ -39,6 +40,10 @@ Edit configuration files on the SD card
     $ open cmdline.txt
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
+
+#### Configure Wi-Fi
+- Create _wpa_supplicant.conf_
+    $ nano /Volumes/boot/wpa_supplicant.conf
 
 #### Connect the USB
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
