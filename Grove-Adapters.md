@@ -53,12 +53,12 @@ UART RX|**D0** (RX)
 
 Grove|Raspberry Pi
 :---|:---
-A0 |A0
-A1 |A1
-A2 |A2
-A3 |A3
-A4 |A4
-A5 |A5
+A0 |*
+A1 |*
+A2 |*
+A3 |*
+A4 |*
+A5 |*
 D5 |GPIO/BCM pin 5
 D6 |GPIO/BCM pin 6
 D16 |GPIO/BCM pin 16
