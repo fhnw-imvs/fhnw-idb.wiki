@@ -37,15 +37,18 @@ Edit configuration files on the SD card
     …
     dtoverlay=dwc2</pre>
 - Open _cmdline.txt_ and add _modules-load=dwc2,g_ether_ after _rootwait_<pre>
+    $ cd /Volumes/boot
     $ open cmdline.txt
     $ cat cmdline.txt
     … rootwait modules-load=dwc2,g_ether …</pre>
 
 #### Configure Wi-Fi
-- Create _wpa_supplicant.conf_
-    $ nano /Volumes/boot/wpa_supplicant.conf
-
-For file content and options, see [Configure Wi-Fi](#configure-wi-fi-1)
+- Create _wpa_supplicant.conf_<pre>
+- On the disk drive named _boot_, create an empty file named _wpa_supplicant.conf_<pre>
+    $ cd /Volumes/boot
+    $ touch wpa_supplicant.conf
+    $ open wpa_supplicant.conf
+- For content and options, see [Configure Wi-Fi](#configure-wi-fi-1)
 
 #### Connect the USB
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
