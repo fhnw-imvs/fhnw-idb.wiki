@@ -46,7 +46,7 @@ Edit configuration files on the SD card
 - On the disk drive named _boot_, create a file named _wpa_supplicant.conf_<pre>
     $ cd /Volumes/boot
     $ nano wpa_supplicant.conf
-- For file content and options, see [Configure Wi-Fi](#configure-wi-fi-1)
+- For file content and options, see [Configure Wi-Fi](#configure-wi-fi)
 
 #### Connect the USB
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
