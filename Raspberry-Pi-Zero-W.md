@@ -192,6 +192,14 @@ To change the priority metric (here wlan0 before usb0), type
 
 (Until next reboot)
 
+## Tools
+### SCP
+#### Copy a file from the computer to the Pi
+    $ scp -P 22 LOCAL_FILE pi@RASPI_IP:RASPI_PATH
+
+#### Copy a file from the Pi to the computer
+    $ scp -P 22 pi@RASPI_IP:RASPI_FILE LOCAL_PATH
+
 ## Code
 ### Java
 #### Install
