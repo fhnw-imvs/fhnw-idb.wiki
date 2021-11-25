@@ -12,26 +12,26 @@
 * [Layout](https://community.particle.io/uploads/default/original/3X/f/5/f53141349fdb736887dbd6e5bc55586220be32ba.png) via [this forum post](https://community.particle.io/t/particle-mesh-starter-kit-grove-adapter-issue/48059/2) or [as a ZIP](https://github.com/SeeedDocument/Grove-Shield-for-Particle-Mesh/raw/master/res/Grove%20Shield%20for%20Particle%20Mesh.zip) from Seeed.
 
 ### Mapping
-Grove|nRF52840 (or M4)
-:---|:---
-A0 |A0
-A1 |A1
-A2 |A2
-A3 |A3
-A4 |A4
-A5 |A5
-D2 |**D5**
-D3 |**D6**
-D4 |**D9**
-D5 |**D10**
-D6<sup>*</sup>|**D21**
-D7<sup>*</sup>|**D22**
-I2C_1 SCL|**D21** (SCL)
-I2C_1 SDA|**D22** (SDA)
-I2C_2 SCL|**D21** (SCL)
-I2C_2 SDA|**D22** (SDA)
-UART TX|**D1** (TX)
-UART RX|**D0** (RX)
+Grove|M4 |nRF52840
+:---|:---|:---
+A0 |A0 |A0
+A1 |A1 |A1
+A2 |A2 |A2
+A3 |A3 |A3
+A4 |A4 |A4
+A5 |A5 |A5
+D2 |**D5**|**D5**
+D3 |**D6**|**D6**
+D4 |**D9**|**D9**
+D5 |**D10**|**D10**
+D6<sup>*</sup>|**D21**|**D23**
+D7<sup>*</sup>|**D22**|**D22**
+I2C_1 SCL|**D21** (SCL)|**D23** (SCL)
+I2C_1 SDA|**D22** (SDA)|**D22** (SDA)
+I2C_2 SCL|**D21** (SCL)|**D23** (SCL)
+I2C_2 SDA|**D22** (SDA)|**D22** (SDA)
+UART TX|**D1** (TX)|**D1** (TX)
+UART RX|**D0** (RX)|**D0** (RX)
 
 <sup>*</sup>) Only if I2C not used
 
