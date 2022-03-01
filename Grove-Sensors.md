@@ -182,7 +182,7 @@ Yellow|SIG (Digital, PWM)
 
 ## Code
 ### CircuitPython
-* https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/grove_ranger (TODO)
+* <s>https://github.com/tamberg/fhnw-idb/blob/master/data-acquisition/CircuitPython/grove_ranger</s> (TODO)
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
