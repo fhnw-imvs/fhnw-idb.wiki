@@ -97,7 +97,7 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet, e.g.
 
 > Note: make sure port scanning is fine with the local network admin, e.g. at FHNW it's not allowed.
 
-    $ % sudo nmap -sS -p22 192.168.2.0-255
+    $ % nmap -p22 192.168.0.23/24
     Nmap scan report for 192.168.0.42
     …
     22/tcp open  ssh
