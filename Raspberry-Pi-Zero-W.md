@@ -93,14 +93,15 @@ Or, use _ifconfig_ (or _ipconfig_ on Windows) you find the local IP prefix, e.g.
         inet 192.168.0.23
         …
 
-Then use [nmap](https://nmap.org/download.html) to scan the subnet, e.g.
+Then use [nmap](https://nmap.org/download.html) to scan the subnet for open ssh ports (port=22), e.g.
 
 > Note: make sure port scanning is fine with the local network admin, e.g. at FHNW it's not allowed.
 
-    $ % nmap -p22 192.168.0.23/24
+    $ % nmap -A -p22 192.168.0.23/24
     Nmap scan report for 192.168.0.42
     …
-    22/tcp open  ssh
+    ORT    STATE SERVICE VERSION
+    22/tcp open  ssh     OpenSSH 8.4p1 Raspbian 5+b1 (protocol 2.0)
 
 ### Access your Pi
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
