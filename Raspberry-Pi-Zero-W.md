@@ -97,7 +97,7 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet for open ssh 
 
 > Note: make sure port scanning is fine with the local network admin, e.g. at FHNW it's not allowed.
 
-    $ % nmap -A -p22 192.168.0.23/24
+    $ nmap -A -p22 192.168.0.23/24
     Nmap scan report for 192.168.0.42
     …
     ORT    STATE SERVICE VERSION
