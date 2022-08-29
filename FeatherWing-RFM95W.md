@@ -16,7 +16,7 @@ See also [SPI control pins](https://learn.adafruit.com/radio-featherwing/pinouts
 
 <img title="CC BY-SA adafruit.com" src="https://farm8.staticflickr.com/7850/32426325757_7fe3647001_z.jpg"/>
 
-Or use the [adapter PCB](https://github.com/tamberg/fhnw-iot/blob/master/08/Fritzing/rfm95w_adapter.fzz?raw=true):
+Or use the [adapter PCB](https://github.com/fhnw-imvs/fhnw-iot/blob/master/08/Fritzing/rfm95w_adapter.fzz?raw=true):
 
 <img title="CC BY-SA T. Amberg, FHNW" src="https://farm8.staticflickr.com/7881/46774523664_6589a634db_z.jpg"/>
 
