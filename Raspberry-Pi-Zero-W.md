@@ -113,7 +113,7 @@ With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _ras
 
 Or, via USB, if there's only one Pi
 
-    $ ssh pi@raspberrypi.local
+    ssh pi@raspberrypi.local
 
 Or [via FTDI Serial](http://makezine.com/2014/02/28/talking-to-the-raspberry-pis-serial-console-with-an-ftdi-breakout-board/) (up to Pi 2, or with [this fix for Pi 3](http://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3/)).
 
