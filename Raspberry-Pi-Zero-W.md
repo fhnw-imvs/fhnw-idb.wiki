@@ -104,6 +104,8 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet for open ssh 
     ORT    STATE SERVICE VERSION
     22/tcp open  ssh     OpenSSH 8.4p1 Raspbian 5+b1 (protocol 2.0)
 
+Search for an entry from the **Raspian** OS.
+
 ### Access your Pi
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
 
