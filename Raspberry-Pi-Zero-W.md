@@ -106,6 +106,14 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet for open ssh 
 
 Search for an entry from the **Raspian** OS.
 
+> Note: If nmap returns just your device, use `sudo`:
+
+    $ sudo nmap -A -p22 192.168.0.23/24
+    Nmap scan report for 192.168.0.42
+    …
+    ORT    STATE SERVICE VERSION
+    22/tcp open  ssh     OpenSSH 8.4p1 Raspbian 5+b1 (protocol 2.0)
+
 ### Access your Pi
 With _ssh_ (or [PuTTY](http://www.putty.org/) on Windows), default password _raspberry_
 
