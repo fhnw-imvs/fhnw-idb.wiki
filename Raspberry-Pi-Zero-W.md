@@ -12,11 +12,12 @@ Use the Raspberry Pi Imager to download and create a bootable SD card
 - Launch the _Raspberry Pi Imager_ tool
 - Choose OS _Raspberry Pi OS (other)_ > _Raspberry Pi OS Lite_
 - Choose SD Card
+- Open the configuration *wheel* to setup SSH, Wifi, ...
 - Flash the (zipped) Raspbian Lite IMG to the SD card
 - Remove and re-insert the SD card to your computer
 - There should now be a disk drive named _boot_
 
-#### Enable SSH
+#### Enable SSH (of not done in step 1)
 Create an _ssh_ marker file on the SD card
 - The following file will enable _sshd_, the SSH daemon, on the Raspberry Pi
 - Navigate to the disk drive named _boot_ and create an empty file named _ssh_ with<pre>
