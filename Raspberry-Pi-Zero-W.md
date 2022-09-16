@@ -104,7 +104,7 @@ Then use [nmap](https://nmap.org/download.html) to scan the subnet for open ssh 
     ORT    STATE SERVICE VERSION
     22/tcp open  ssh     OpenSSH 8.4p1 Raspbian 5+b1 (protocol 2.0)
 
-Search for an entry from the **Raspian** OS.
+Be patient - and it is possible that your new device is not found on the first run. Search for an entry from the **Raspbian** OS.
 
 > Note: If nmap returns just your device, use `sudo`:
 
