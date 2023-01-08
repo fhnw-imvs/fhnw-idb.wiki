@@ -7,7 +7,7 @@
 * https://learn.adafruit.com/the-things-network-for-feather/arduino-setup
 * Library: Sketch > Include Library > Manage Libraries > MCCI LoRaWAN LMIC > Install
 ### Python
-* https://learn.adafruit.com/using-lorawan-and-the-things-network-with-circuitpython
+* https://github.com/fhnw-imvs/fhnw-idb/tree/master/data-transport/CircuitPython/lorawan_abp
 ## Pinout
 * https://learn.adafruit.com/radio-featherwing/pinouts
 <img title="CC BY-SA adafruit.com" width="640" src="https://cdn-learn.adafruit.com/assets/assets/000/035/100/large1024/feather_pinouts.jpg?1472066203"/>
