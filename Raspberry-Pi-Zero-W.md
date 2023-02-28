@@ -54,7 +54,7 @@ Edit configuration files on the SD card
 
 ### Get USB access from Windows
 #### Install RNDIS driver on Windows
-- Download http://web1.moddevices.com/shared/mod-duo-rndis.zip<br/>
+- Download https://modclouddownloadprod.blob.core.windows.net/shared/mod-duo-rndis.zip<br/>
   (see https://forum.moddevices.com/t/rndis-driver-for-windows-10/299)
 - Open device management (_WINDOWS-R_, type _cmd_, _RETURN_, type _devmgmt.msc_, _RETURN_)
 - Find the new USB device in the device tree (e.g. COM3, usually showing a warning)
