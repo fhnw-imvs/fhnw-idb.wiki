@@ -10,7 +10,7 @@
 Use the Raspberry Pi Imager to download and create a bootable SD card
 - Insert an SD card to your computer
 - Launch the _Raspberry Pi Imager_ tool
-- Choose OS _Raspberry Pi OS (other)_ > _Raspberry Pi OS Lite_
+- Choose OS _Raspberry Pi OS (other)_ > _Raspberry Pi OS Lite (32-bit)_
 - Choose SD Card
 - Open the configuration *wheel* to setup SSH, Wifi, ...
 - Flash the (zipped) Raspbian Lite IMG to the SD card
