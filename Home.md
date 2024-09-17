@@ -24,7 +24,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [FeatherWing ESP32 AirLift](./FeatherWing-ESP32-AirLift) Wi-Fi
 * [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN<sup>*</sup>
 
-<i><sup>*</sup>Supply Chain Challenge only</i>
+<i><sup>*</sup>Smart Classroom Challenge only</i>
 
 ### Grove sensors
 * [Button](./Grove-Sensors#button)
