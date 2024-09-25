@@ -15,15 +15,15 @@ Use the Raspberry Pi Imager to download and create a bootable SD card
 - Open the configuration *wheel* to setup SSH, Wifi, ...
 - Flash the (zipped) Raspbian Lite IMG to the SD card
 - Remove and re-insert the SD card to your computer
-- There should now be a disk drive named _boot_
+- There should now be a disk drive named _bootfs_
 
 #### Enable SSH (if not done in step 1)
 Create an _ssh_ marker file on the SD card
 - The following file will enable _sshd_, the SSH daemon, on the Raspberry Pi
-- Navigate to the disk drive named _boot_ and create an empty file named _ssh_ with<pre>
-    $ cd /Volumes/boot
+- Navigate to the disk drive named _bootfs_ and create an empty file named _ssh_ with<pre>
+    $ cd /Volumes/bootfs
     $ touch ssh</pre>
-    or on Windows, assuming the _boot_ drive is _E:_<pre>
+    or on Windows, assuming the _bootfs_ drive is _E:_<pre>
     C:\> E:
     E:\> type nul > ssh</pre>
 - Note: once _sshd_ is enabled, the Raspberry Pi will remove the _ssh_ file
@@ -33,8 +33,8 @@ Edit configuration files on the SD card. The SD card must be inserted in your ho
 Follow these [instructions](https://forums.raspberrypi.com/viewtopic.php?t=376578) on how to configure a headless Raspberry Pi.
 
 #### Configure Wi-Fi (optional)
-- On the disk drive named _boot_, create a file named _wpa_supplicant.conf_<pre>
-    $ cd /Volumes/boot
+- On the disk drive named _bootfs_, create a file named _wpa_supplicant.conf_<pre>
+    $ cd /Volumes/bootfs
     $ nano wpa_supplicant.conf
 - For file content and options, see [Configure Wi-Fi](#configure-wi-fi)
 
