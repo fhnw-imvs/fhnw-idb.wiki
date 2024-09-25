@@ -29,18 +29,8 @@ Create an _ssh_ marker file on the SD card
 - Note: once _sshd_ is enabled, the Raspberry Pi will remove the _ssh_ file
 
 #### Enable RNDIS
-Edit configuration files on the SD card
-- The following edits convert the Raspberry into a RNDIS USB device
-- Open _config.txt_ and append _dtoverlay=dwc2_<pre>
-    $ cd /Volumes/boot
-    $ nano config.txt
-    $ cat config.txt
-    …
-    dtoverlay=dwc2</pre>
-- Open _cmdline.txt_ and add _modules-load=dwc2,g_ether_ after _rootwait_<pre>
-    $ nano cmdline.txt
-    $ cat cmdline.txt
-    … rootwait modules-load=dwc2,g_ether …</pre>
+Edit configuration files on the SD card. The SD card must be inserted in your host computer.
+Follow these [instructions](https://forums.raspberrypi.com/viewtopic.php?t=376578) on how to configure a headless Raspberry Pi.
 
 #### Configure Wi-Fi (optional)
 - On the disk drive named _boot_, create a file named _wpa_supplicant.conf_<pre>
@@ -50,7 +40,8 @@ Edit configuration files on the SD card
 
 #### Connect the USB
 - Insert the SD card into the Raspberry Pi (it is the Pi's "hard disk")
-- Connect the USB cable, use the left USB connector on the Raspberry Pi
+- Connect the USB cable, use the **left USB connector** on the Raspberry Pi
+- Be patience; depending on the Raspberry Pi model the initial boot and configuration **may take a few minutes and a few reboots**.
 
 ### Get USB access from Windows
 #### Install RNDIS driver on Windows
