@@ -1,6 +1,11 @@
 ## Buy
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/ (~15$)
 
+## Remarks
+Setting up a Pi is more complex than with a microcontroller. The route via Wi-Fi, either in the home network or with a mobile hotspot, is easier than a direct connection via a USB cable.
+
+Choose a simple way first. Make sure that both devices are ultimately on the same Wi-Fi network so that they can communicate with each other. Another Wi-Fi network can be added to the Pi at any time.
+
 ## Setup
 ### Create a bootable SD card
 #### Download Raspberry Pi Imager
@@ -10,12 +15,14 @@
 Use the Raspberry Pi Imager to download and create a bootable SD card
 - Insert an SD card to your computer
 - Launch the _Raspberry Pi Imager_ tool
-- Choose OS _Raspberry Pi OS (other)_ > _Raspberry Pi OS Lite (32-bit)_
+- Choose OS _Raspberry Pi OS (other)_ > __Raspberry Pi OS Lite (32-bit)__
 - Choose SD Card
-- Open the configuration *wheel* to setup SSH, Wifi, ...
+- Open the configuration to setup SSH, Wifi, ...
 - Flash the (zipped) Raspbian Lite IMG to the SD card
 - Remove and re-insert the SD card to your computer
 - There should now be a disk drive named _bootfs_
+
+Further information can be found in the official documentation, see [Install using Imager](https://www.raspberrypi.com/documentation/computers/getting-started.html#raspberry-pi-imager).
 
 #### Enable SSH (if not done in step 1)
 Create an _ssh_ marker file on the SD card
@@ -28,11 +35,13 @@ Create an _ssh_ marker file on the SD card
     E:\> type nul > ssh</pre>
 - Note: once _sshd_ is enabled, the Raspberry Pi will remove the _ssh_ file
 
-#### Enable RNDIS
+#### Enable RNDIS (optional)
 Edit configuration files on the SD card. The SD card must be inserted in your host computer.
 Follow these [instructions](https://forums.raspberrypi.com/viewtopic.php?t=376578) on how to configure a headless Raspberry Pi.
 
-#### Configure Wi-Fi (optional)
+#### Configure Wi-Fi (if not done in step 1)
+**WARNING**: _wpa_supplicant.conf_ is not supported on _bookworm_ and higher OS-releases.
+
 - On the disk drive named _bootfs_, create a file named _wpa_supplicant.conf_<pre>
     $ cd /Volumes/bootfs
     $ nano wpa_supplicant.conf
@@ -72,6 +81,8 @@ Follow these [instructions](https://forums.raspberrypi.com/viewtopic.php?t=37657
 - https://superuser.com/questions/1150562/how-to-connect-to-a-raspberry-pi-zero-to-an-ubuntu-laptop-by-usb/1219319#1219319
 
 ### Find your Pi
+Further information can be found in the official documentation, see [Find the IP address of your Raspberry Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#find-the-ip-address-of-your-raspberry-pi).
+
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
 
     $ dns-sd -G v4 raspberrypi.local
