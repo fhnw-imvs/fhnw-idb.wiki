@@ -81,7 +81,7 @@ Follow these [instructions](https://forums.raspberrypi.com/viewtopic.php?t=37657
 - https://superuser.com/questions/1150562/how-to-connect-to-a-raspberry-pi-zero-to-an-ubuntu-laptop-by-usb/1219319#1219319
 
 ### Find your Pi
-Further information can be found in the official documentation, see [Find the IP address of your Raspberry Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#find-the-ip-address-of-your-raspberry-pi).
+Further information can be found in the official documentation, see [Find the IP address of your Raspberry Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address).
 
 To find your Pi Zero via USB (if Internet Sharing is enabled), type
 
