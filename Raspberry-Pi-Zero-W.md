@@ -9,7 +9,7 @@ Choose a simple way first. Make sure that both devices are ultimately on the sam
 ## Setup
 ### Create a bootable SD card
 
-Please check first the [Install an operating system](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system) from Raspberry Pi Documentation. **It is always up to date.**
+Please check first [Install an operating system](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system) from Raspberry Pi Documentation. **It is always up to date.**
 
 #### Download Raspberry Pi Imager
 - Download the [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) tool and install it
