@@ -49,10 +49,10 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Grove Jumper Wires](./Grove-Adapters#grove-jumper-wires)
 
 ## IoT platforms
+* [ThingSpeak](./IoT-Platforms#thingspeak)
 * [Dweet.io](./IoT-Platforms#dweetio)
 * [IFTTT](./IoT-Platforms#ifttt)
 * [Node-RED](./IoT-Platforms#node-red)
-* [ThingSpeak](./IoT-Platforms#thingspeak)
 
 ## Resources
 ### IoT books
@@ -60,10 +60,6 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Design](./IoT-Books#design)
 * [Makers](./IoT-Books#makers)
 * [Future](./IoT-Books#future)
-
-### Javascript
-* http://eloquentjavascript.net/index.html
-* https://github.com/advanced-js/syllabus#resources
 
 ### Python
 * https://www.learnpython.dev/
