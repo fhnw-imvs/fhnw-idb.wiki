@@ -42,7 +42,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [4-Digit Display](./Grove-Actuators#4-digit-display-tm1637)
 * [Buzzer](./Grove-Actuators#buzzer)
 * [Chainable RGB LED](./Grove-Actuators#chainable-rgb-led)
-* [Red LED](./Grove-Actuators#led)
+* [LED](./Grove-Actuators#led)
 
 ### Grove adapters
 * [Grove Shield for Feather](./Grove-Adapters#grove-shield-for-feather) by Particle
