@@ -18,10 +18,7 @@ Found a typo or something missing? [Submit an issue](./../issues).
 * [Raspberry Pi Zero W](./Raspberry-Pi-Zero-W) with Wi-Fi & BLE
 
 ### Microcontrollers
-* [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE
-
-### Extensions
-* [FeatherWing ESP32 AirLift](./FeatherWing-ESP32-AirLift) Wi-Fi
+* [Feather nRF52840 Express](./Feather-nRF52840-Express) with BLE with extension [FeatherWing ESP32 AirLift](./FeatherWing-ESP32-AirLift) Wi-Fi
 
 ### Grove sensors
 * [Button](./Grove-Sensors#button)
