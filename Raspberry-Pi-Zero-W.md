@@ -218,51 +218,11 @@ To change the priority metric (here wlan0 before usb0), type
     $ scp -P 22 pi@RASPI_IP:RASPI_FILE LOCAL_PATH
 
 ## Code
-### Java
-#### Install
-* https://www.raspberrypi.org/blog/oracle-java-on-raspberry-pi/<pre>
-    $ sudo apt-get update && sudo apt-get install oracle-java7-jdk</pre>
-* Optional: <pre>$ sudo apt-get install maven</pre>
-
-#### Libraries & Examples
-* http://pi4j.com/ (wiringPi wrapper in Java)<pre>
-    $ curl -s get.pi4j.com | sudo bash</pre>
-* http://pi4j.com/example/serial.html
-* http://pi4j.com/example/control.html
-### Javascript with Node.js
-* https://nodejs.org/
-#### Install Node.js
-* Get the latest LTS (long term support) version from https://nodejs.org/en/download/ e.g. v10.15.3
-* Or use a previous version from https://nodejs.org/en/download/releases/ (for compatibility)
-* Use the following commands with the selected version, e.g. for v10.15.3<pre>
-    $ wget https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-armv6l.tar.gz
-    $ tar -xzf node-v10.15.3-linux-armv6l.tar.gz
-    $ cd node-v10.15.3-linux-armv6l/
-    $ sudo cp -R * /usr/local/
-    $ node -v
-    v10.15.3</pre>
-
-#### Install Noble (BLE Central)
-* Update _apt-get_ with<pre>
-    $ sudo apt-get update</pre>
-* Install prerequisites with<pre>
-    $ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev</pre>
-* Install the [abandonware fork](https://github.com/abandonware/noble) of _noble_ with<pre>
-    $ npm install @abandonware/noble</pre>
-
-#### Libraries & Examples
-* https://www.npmjs.com/package/rpi-gpio
-* https://nodejs.org/api/stream.html
-* https://github.com/abandonware/noble (BLE Central)
-* https://github.com/abandonware/bleno (BLE Peripheral)
 ### Python
 * https://www.raspberrypi.org/documentation/linux/software/python.md (Installing Python packages)
 * https://github.com/RPi-Distro/python-gpiozero
 * https://github.com/Seeed-Studio/grove.py
 * http://www.bluez.org/ (BLE)
-### C
-* http://wiringpi.com/
-* https://github.com/tamberg/fhnw-syspr
 
 ## Pinout
 * https://pinout.xyz/
@@ -272,4 +232,3 @@ To change the priority metric (here wlan0 before usb0), type
 ## Resources
 * https://www.raspberrypi.org/products/raspberry-pi-zero-w/
 * https://learn.adafruit.com/series/learn-raspberry-pi
-* http://www.tamberg.org/fhnw/2019/Syspr00Einfuehrung.pdf (p.21 ff.)
