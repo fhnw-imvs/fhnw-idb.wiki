@@ -6,8 +6,6 @@ Setting up a Pi is more complex than with a microcontroller. The route via Wi-Fi
 
 Choose a simple way first. Make sure that both devices are ultimately on the same Wi-Fi network so that they can communicate with each other. Another Wi-Fi network can be added to the Pi at any time.
 
-Here’s a step-by-step guide to setting up a **Raspberry Pi Zero W** using **Raspberry Pi OS (Bookworm)** and connecting it to a **mobile hotspot**:
-
 ## Setup
 
 ### **1. Flash Raspberry Pi OS (Bookworm) onto an SD Card**
@@ -31,12 +29,12 @@ Here’s a step-by-step guide to setting up a **Raspberry Pi Zero W** using **Ra
 3. Insert the SD card into the **Raspberry Pi Zero W**.
 4. Power it on using a **USB cable** connected to a power adapter or computer.
 5. Use the mobile hotspot from step 1 to check connected devices or use 
-   - use mDNS and 
+   - [mDNS](https://www.raspberrypi.com/documentation/computers/remote-access.html#resolve-raspberrypi-local-with-mdns) and 
      ```bash
      ping raspberrypi.local
      ```
      or the hostname you set during the flash process.
-   - an IP scanner app to find the **Raspberry Pi’s IP**.
+   - an [IP scanner](https://www.raspberrypi.com/documentation/computers/remote-access.html#find-devices-with-nmap) app to find the **Raspberry Pi’s IP**.
 6. Connect via SSH from your computer or phone:
    ```bash
    ssh pi@<IP_ADDRESS>
