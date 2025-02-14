@@ -22,21 +22,13 @@ Found a typo or something missing? [Submit an issue](./../issues).
 
 ### Extensions
 * [FeatherWing ESP32 AirLift](./FeatherWing-ESP32-AirLift) Wi-Fi
-* [FeatherWing RFM95W](./FeatherWing-RFM95W) LoRaWAN<sup>*</sup>
-
-<i><sup>*</sup>Smart Classroom Challenge only</i>
 
 ### Grove sensors
 * [Button](./Grove-Sensors#button)
-* [CO2 Sensor](./Grove-Sensors#co2-sensor-scd30)<sup>*</sup>
 * [Light Sensor v1.2](./Grove-Sensors#light-sensor-v12)
-* [PIR Sensor](./Grove-Sensors#pir-motion-sensor)<sup>*</sup>
 * [Rotary Angle Sensor](./Grove-Sensors#rotary-angle-sensor)
 * [Temperature & Humidity Sensor](./Grove-Sensors#temperature--humidity-sensor-dht11)
-* [Tilt Sensor](./Grove-Sensors#tilt-switch)<sup>*</sup>
 * [Ultrasonic Ranger](./Grove-Sensors#ultrasonic-ranger)
-
-<i><sup>*</sup>Smart Classroom Challenge only</i>
 
 ### Grove actuators
 * [4-Digit Display](./Grove-Actuators#4-digit-display-tm1637)
