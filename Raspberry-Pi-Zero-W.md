@@ -17,7 +17,7 @@ Here’s a step-by-step guide to setting up a **Raspberry Pi Zero W** using **Ra
    - **Raspberry Pi Model:** Raspberry Pi Zero
    - **Operating System:** Raspberry Pi OS Lite (Bookworm, 32-bit)
    - **Storage:** Select your SD card.
-4. Click button *Continue* and configure:
+4. Click button *Continue* and configure clicking *Edit settings*:
    - **Username and password**
    - **Enable SSH** (Use password or public key authentication)
    - **Set Wi-Fi SSID and Password** (For your mobile hotspot)
