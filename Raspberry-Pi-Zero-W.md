@@ -11,7 +11,7 @@ Here’s a step-by-step guide to setting up a **Raspberry Pi Zero W** using **Ra
 ## Setup
 
 ### **1. Flash Raspberry Pi OS (Bookworm) onto an SD Card**
-1. **Download the Raspberry Pi Imager** from [[here](https://www.raspberrypi.com/software/)].
+1. **Download the Raspberry Pi Imager** from [here](https://www.raspberrypi.com/software/).
 2. Insert your microSD card into your computer.
 3. Open Raspberry Pi Imager and select:
    - **Operating System:** Raspberry Pi OS Lite (Bookworm, 32-bit)
