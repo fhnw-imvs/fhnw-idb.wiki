@@ -111,7 +111,7 @@ Yellow|SIG (Digital, PWM)
 
 ## Code
 ### CircuitPython
-* https://github.com/fhnw-imvs/fhnw-idb/blob/master/data-acquisition/CircuitPython/grove_ranger
+* https://github.com/fhnw-imvs/fhnw-idb/tree/master/data-acquisition/CircuitPython/grove_ultrasonic_ranger
 ### Python on Raspberry Pi
 * Library: https://github.com/Seeed-Studio/grove.py
 ## Resources
