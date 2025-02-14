@@ -26,16 +26,18 @@ Here’s a step-by-step guide to setting up a **Raspberry Pi Zero W** using **Ra
 ---
 
 ### **2. Boot the Raspberry Pi and Connect via SSH**
-1. Insert the SD card into the **Raspberry Pi Zero W**.
-2. Power it on using a **USB cable** connected to a power adapter or computer.
-3. Use a mobile hotspot to check connected devices or use 
+1. Check that your mobile hotspot is activated.
+2. Connect your computer to the same hotspot.
+3. Insert the SD card into the **Raspberry Pi Zero W**.
+4. Power it on using a **USB cable** connected to a power adapter or computer.
+5. Use the mobile hotspot from step 1 to check connected devices or use 
    - use mDNS and 
      ```bash
      ping raspberrypi.local
      ```
      or the hostname you set during the flash process.
    - an IP scanner app to find the **Raspberry Pi’s IP**.
-4. Connect via SSH from your computer or phone:
+6. Connect via SSH from your computer or phone:
    ```bash
    ssh pi@<IP_ADDRESS>
    ```
