@@ -6,6 +6,92 @@ Setting up a Pi is more complex than with a microcontroller. The route via Wi-Fi
 
 Choose a simple way first. Make sure that both devices are ultimately on the same Wi-Fi network so that they can communicate with each other. Another Wi-Fi network can be added to the Pi at any time.
 
+Here’s a step-by-step guide to setting up a **Raspberry Pi Zero W** using **Raspberry Pi OS (Bookworm)** and connecting it to a **mobile hotspot**:
+
+## Setup
+
+### **1. Flash Raspberry Pi OS (Bookworm) onto an SD Card**
+1. **Download the Raspberry Pi Imager** from [[here](https://www.raspberrypi.com/software/)](https://www.raspberrypi.com/software/).
+2. Insert your microSD card into your computer.
+3. Open Raspberry Pi Imager and select:
+   - **Operating System:** Raspberry Pi OS Lite (Bookworm, 32-bit)
+   - **Storage:** Select your SD card.
+4. Click the ⚙️ (Advanced Settings) and configure:
+   - **Enable SSH** (Use password or public key authentication)
+   - **Set Wi-Fi SSID and Password** (For your mobile hotspot)
+   - **Set hostname** (e.g., `pi-zero`)
+5. Click **Write** to flash the OS.
+
+---
+
+### **2. Configure Wi-Fi for Mobile Hotspot**
+Since Bookworm uses **NetworkManager**, we need to manually configure the connection:
+
+#### Preconfigure Wi-Fi Before Boot (Headless Setup)**
+If you enabled Wi-Fi during the imaging process, skip this step. Otherwise:
+1. **Remove and reinsert the SD card** into your computer after flashing.
+2. Navigate to the `boot` partition.
+3. Create a new file:  
+   ```
+   system-connections/my-hotspot.nmconnection
+   ```
+4. Add the following content (**replace `Your_Hotspot_SSID` and `Your_Password`**):
+   ```
+   [connection]
+   id=my-hotspot
+   type=wifi
+
+   [wifi]
+   mode=infrastructure
+   ssid=Your_Hotspot_SSID
+
+   [wifi-security]
+   key-mgmt=wpa-psk
+   psk=Your_Password
+
+   [ipv4]
+   method=auto
+
+   [ipv6]
+   method=ignore
+   ```
+5. **Set correct permissions (when in the Pi):**
+   ```bash
+   sudo chmod 600 /etc/NetworkManager/system-connections/my-hotspot.nmconnection
+   ```
+6. **Restart NetworkManager:**
+   ```bash
+   sudo systemctl restart NetworkManager
+   ```
+
+---
+
+### **3. Boot the Raspberry Pi and Connect via SSH**
+1. Insert the SD card into the **Raspberry Pi Zero W**.
+2. Power it on using a **USB cable** connected to a power adapter or computer.
+3. Use a mobile hotspot to check connected devices or use an IP scanner app to find the **Raspberry Pi’s IP**.
+4. Connect via SSH from your computer or phone:
+   ```bash
+   ssh pi@<IP_ADDRESS>
+   ```
+   - **Default username:** `pi`
+   - **Default password:** `raspberry`
+
+---
+
+### **4. Update and Configure the System**
+1. Update system packages:
+   ```bash
+   sudo apt update && sudo apt upgrade -y
+   ```
+2. Open **Raspberry Pi Config**:
+   ```bash
+   sudo raspi-config
+   ```
+   - Change password
+   - Set the correct timezone
+   - Enable interfaces (I2C, SPI, etc.) if needed
+
 ## Setup
 ### Create a bootable SD card
 
