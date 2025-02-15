@@ -59,6 +59,8 @@ Choose a simple way first. Make sure that both devices are ultimately on the sam
    - Set the correct timezone
    - Enable interfaces (I2C, SPI, etc.) if needed
 
+**Now, the Raspberry Pi Zero W is ready!**
+
 ## Tools
 ### SCP
 #### Copy a file from the computer to the Pi
