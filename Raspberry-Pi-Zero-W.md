@@ -28,7 +28,7 @@ Choose a simple way first. Make sure that both devices are ultimately on the sam
 2. Connect your computer to the same hotspot.
 3. Insert the SD card into the **Raspberry Pi Zero W**.
 4. Power it on using a **USB cable** connected to a power adapter or computer.
-5. Use the mobile hotspot from step 1 to check connected devices or use 
+5. **Be patient. This step can initially take several minutes,** Use the mobile hotspot from step 1 to check connected devices or use 
    - [mDNS](https://www.raspberrypi.com/documentation/computers/remote-access.html#resolve-raspberrypi-local-with-mdns) and 
      ```bash
      ping raspberrypi.local
