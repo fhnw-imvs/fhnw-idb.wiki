@@ -99,26 +99,19 @@ Yellow|SIG (Digital)
 ## Buy
 * https://www.seeedstudio.com/Grove-Temp-Humi-Sensor-SHT41-p-5383.html (~6.50$)
 ## Pinout
-Connect to Grove D&lt;XY&gt;
-
-Color|Signal
-:---|:---
-Black|GND
-Red|VCC (3.3V)
-White|NC
-Yellow|SIG (Digital)
+Connect to Grove SCL, SCA
 
 ## Code
 ### CircuitPython
 * https://github.com/fhnw-imvs/fhnw-idb/blob/master/data-acquisition/CircuitPython/sht
 ### Python on Raspberry Pi
-* Library: https://github.com/Seeed-Studio/grove.py
+* Library: https://github.com/Sensirion/raspberry-pi-i2c-sht4x
 ## Resources
-* https://wiki.seeedstudio.com/Grove-SHT4x//
-* https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
+* https://wiki.seeedstudio.com/Grove-SHT4x
+* https://files.seeedstudio.com/wiki/SHT4x/SHT4x_Datasheet.pdf
 
 # Ultrasonic Ranger
-<img title="(c) seeedstudio.com" width="300" src="https://files.seeedstudio.com/wiki/SHT4x/SHT4x.jpeg"/>
+<img title="(c) seeedstudio.com" width="300" src="https://files.seeedstudio.com/wiki/Grove_Ultrasonic_Ranger/V2.jpg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html (~4$)
