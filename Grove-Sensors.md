@@ -94,7 +94,7 @@ Yellow|SIG (Digital)
 * https://github.com/Seeed-Studio/Grove_Temperature_And_Humidity_Sensor
 
 # Temperature & Humidity Sensor (SHT41)
-<img title="(c) seeedstudio.com" width="300" src="https://c2.staticflickr.com/8/7895/32128011907_1fb438460d.jpg"/>
+<img title="(c) seeedstudio.com" width="300" src="https://files.seeedstudio.com/wiki/SHT4x/SHT4x.jpeg"/>
 
 ## Buy
 * https://www.seeedstudio.com/Grove-Temp-Humi-Sensor-SHT41-p-5383.html (~6.50$)
