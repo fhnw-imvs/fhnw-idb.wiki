@@ -13,7 +13,7 @@ Choose a simple way first. Make sure that both devices are ultimately on the sam
 2. Insert your microSD card into your computer.
 3. Open Raspberry Pi Imager and select:
    - **Raspberry Pi Model:** Raspberry Pi Zero 2 W
-   - **Operating System:** Raspberry Pi OS Lite (Bookworm, 32-bit)
+   - **Operating System:** Raspberry Pi OS Lite (Bookworm, 32-bit), Look under "Raspberry Pi OS (other)"
    - **Storage:** Select your SD card.
 4. Click button *Continue* and configure clicking *Edit settings*:
    - **Username and password**
