@@ -17,8 +17,8 @@ Choose a simple way first. Make sure that both devices are ultimately on the sam
    - **Storage:** Select your SD card.
 4. Click button *Continue* and configure clicking *Edit settings*:
    - **Username and password**
-   - **Enable SSH** (Use password or public key authentication)
    - **Set Wi-Fi SSID and Password** (For your mobile hotspot)
+   - Under Services: **Enable SSH** (Use password or public key authentication)
    - Optional: **Set hostname** (e.g., `pi-zero`)
 5. Click **Write** to flash the OS.
 ---
