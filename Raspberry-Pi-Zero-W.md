@@ -25,7 +25,7 @@ Choose a simple way first. Make sure that both devices are ultimately on the sam
 
 ### **2. Boot the Raspberry Pi and Connect via SSH**
 1. Check that your mobile hotspot is activated.
-2. Connect your computer to the same hotspot.
+2. Connect **your computer to the same hotspot.**
 3. Insert the SD card into the **Raspberry Pi Zero W**.
 4. Power it on using a **USB cable** connected to a power adapter or computer.
 5. **Be patient. This step can initially take several minutes.**  
